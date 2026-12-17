@@ -1,47 +1,33 @@
-### Hello there, i'm Lucas! 👋
+# Lucas Menezes
 
-I'm a fullstack web developer and my best stack is js + Vue << also js 👌😜
-    
-I've love to study tecnology and how it makes the world change! 🚀<br>
-- Currently i'm working harder to learn some front-end tecnologies as ReactJS (what i really enjoying) and also increase my knowledge in some 
-back-end tecnologies as node.js and docker
-- If you need to reach me just call me on my e-mail or LinkedIn (just click on the media buttons below);
+Full stack developer in São Paulo. Most of my day goes into back-end services in
+**Node.js / NestJS** and **C# / .NET**, and the React screens that sit on top of them.
 
-<div>
-  <a href="https://github.com/Luckmenez">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Luckmenez&show_icons=true&theme=darcula&include_all_commits=true&count_private=true">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luckmenez&layout=compact&langs_count=16&theme=darcula"
-</div>
+I care about the boring parts that keep a system alive: tests that catch real bugs,
+clear boundaries between services, and pull requests small enough to review.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Lucas_js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Lucas_js" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg">
-  <img align="center" alt="Lucas_js" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-plain.svg">
-</div>
+Currently a developer at **Rautaki**, working with .NET and React.
 
-##
-    
-<div>
-  <a href="https://www.linkedin.com/in/lucas-silva-menezes/" target="_blank"><img src="https://img.shields.io/badge/-Linkedin-%230077B5?style=for-the-badge&logo-linkedin&logoColor=white" target="_blank"></a>
-  <a href="mailto:luckmenez@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</div>
+## Projects worth a look
 
-    
- ![Snake animation](https://github.com/Luckmenez/Luckmenez/blob/output/github-contribution-grid-snake.svg)
+| Project | What it is | Built with |
+|---|---|---|
+| [11soat-node-orders](https://github.com/Luckmenez/11soat-node-orders) | Orders microservice from my Software Architecture postgrad (FIAP), with 97% test coverage checked on SonarCloud | NestJS, TypeScript |
+| [worker_fiapX_11soat](https://github.com/Luckmenez/worker_fiapX_11soat) | Async video worker: takes jobs from RabbitMQ, pulls frames with FFmpeg, zips them and stores the result on S3 | Node.js, RabbitMQ, AWS S3 |
+| [cash-flow](https://github.com/Luckmenez/cash-flow) | Expense API with monthly reports in Excel and PDF, and error messages in four languages | .NET 10, EF Core, MySQL |
+| [go-crud](https://github.com/Luckmenez/go-crud) | REST API in Go, with the handler and the SQL kept in separate layers and the schema versioned by migrations | Go, chi, pgx, PostgreSQL |
 
+## Right now
 
+- Studying software architecture at FIAP (SOAT)
+- Learning Go by building small services ([go-crud](https://github.com/Luckmenez/go-crud), [usd-converter](https://github.com/Luckmenez/usd-converter))
+- Writing on LinkedIn about what I learn on the job
 
-<!--
-**Luckmenez/Luckmenez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Stack
 
-Here are some ideas to get you started:
+**Back end:** Node.js, NestJS, C#/.NET, Go · **Front end:** React, Next.js, TypeScript ·
+**Infra:** Docker, RabbitMQ, AWS S3 · **Data:** PostgreSQL, MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/lucas-silva-menezes/) · [luckmenez@gmail.com](mailto:luckmenez@gmail.com)
